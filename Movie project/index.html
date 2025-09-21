@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="main-div">
+            <div class="image-div">
+                <img src="Images/22638-dune-alon-amir-warner-brothers.jpg" class="img1">
+            </div>
+            <div class="info-div">
+                <img src="Images/netflix.png" class="img2">
+                <div class="navigation-div">
+                    <nav>
+                        <a class="a1" href="#">Main</a>
+                        <a class="a1" href="#">About Us</a>
+                        <a class="a1" href="#">Contact Us</a>
+                        <a class="a1" href="#">Movies</a>
+                    </nav>
+                    <form>
+                        <img src="Images/search (1).png" class="searchImg">
+                        <input type="text" name="text" placeholder="Search For A Film" id="i1" oninput="searchForMovie()">
+                    </form>
+                    <div class="btnDiv">
+                        <button id="btn1">View Cart</button>
+                        <button class="btn2">Log In</button>
+                    </div>
+                </div>
+            </div>
+            <div class="miniInfo">
+                <h1 class="h1-1">DUNE</h1>
+                <div class="rating">
+                    <div class="rating-info">
+                        <img src="Images/star.png" class="img3">
+                        <p class="paragraph1">8.5</p>
+                        <p class="paragraph2">2h 35m</p>   
+                    </div>
+                    <div class="info">
+                        <p class="paragraph2">Action,adventure,Drama 2021</p>
+                        <p class="paragraph2">a noble family becomes emborlled in a war for control over the galaxy's most <br> valuable asset while its heir beocomes troubled by visions of dark feture.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="main-Infos">
+                <div class="twoDivs">
+                    <div class="firstDiv">
+                        <h3 class="h3-1">CATEGORY</h3>
+                        <p class="paragraph3">Drama</p>
+                    </div>
+                    <div class="secondDIv">
+                        <h3 class="h3-1">Director/Writer</h3>
+                        <p class="paragraph3">Director: Denis Villeneuve</p>
+                    </div>
+                </div>
+                <div class="SecondTwoDivs">
+                    <div class="firstDiv">
+                        <h3 class="h3-1">STORYLINE</h3>
+                        <p class="paragraph3">The storyline of Dune follows Paul Atreides,<br> a gifted young noble from House Atreides, who is<br> thrust into a dangerous conflict over the desert planet.<br></p>
+                    </div>
+
+                    <div class="secondDIv">
+                        <h3 class="h3-1">Stars</h3>
+                        <p class="paragraph3">Timothée Chalamet,Oscar Isaac,Zendaya<br>Josh Brolin</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cartInfo">
+        </div>
+        <div class="secondMainDiv">
+            <div class="moviesDiv">
+                <div class="three-div">
+                    <div class="firstMovie" data-name="Wicked">
+                        <img src="Images/download.jpg" class="img4">
+                        <h3 class="h3-2">Wicked</h3>
+                        <p class="paragraph4"><img src="Images/star.png" class="img3"> 7.5</p>
+                        <p class="paragraph4">Description: A magical musical adaptation<br>of the Broadway hit, exploring the untold<br> story of the witches of Oz.</p>
+                        <div class="viewBtnDiv">
+                            <button class="viewBtn">Add To Cart</button>
+                        </div>
+                    </div>
+                    <div class="firstMovie" data-name="dune">
+                        <img src="Images/dune01.jpg" class="img4">
+                        <h3 class="h3-2">Dune</h3>
+                        <p class="paragraph4"><img src="Images/star.png" class="img3"> 8.5</p>
+                        <p class="paragraph4">Description: Dune is a science fiction<br> epic set in a distant noble families<br> battle for control of the desert planet.</p>
+                        <div class="viewBtnDiv">
+                            <button class="viewBtn">Add To Cart</button>
+                        </div>
+                    </div>
+                    <div class="firstMovie" data-name="Arrival">
+                        <img src="Images/6ec67b11-b282-4383-85ac-38c4731b40e4.webp" class="img4">
+                        <h3 class="h3-2">Arrival</h3>
+                        <p class="paragraph4"><img src="Images/star.png" class="img3"> 7.7</p>
+                        <p class="paragraph4">Description: Directed by Denis Villeneuve.<br> A quiet, intelligent alien-contact story that’s<br> more about time than action.</p>
+                        <div class="viewBtnDiv">
+                            <button class="viewBtn">Add To Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="secondThreeDiv" data-name="Matrix">
+                    <div class="firstMovie">
+                        <img src="Images/AAAABZzDupwylH-h0zoEyASxaxb-eXBvlskslcNE-zYTrF4-vtehLHmkb13FL95R8M9mjji5whxBux6iS-fKTRiHju_wAuMgRi7Dwybo.jpg" class="img4">
+                        <h3 class="h3-2">The Matrix</h3>
+                        <p class="paragraph4"><img src="Images/star.png" class="img3"> 8.5</p>
+                        <p class="paragraph4">Description: A groundbreaking sci-fi about<br> control, freedom, and reality itself.<br> Philosophical and action-packed</p>
+                        <div class="viewBtnDiv">
+                            <button class="viewBtn">Add To Cart</button>
+                        </div>
+                    </div>
+                    <div class="firstMovie" >
+                        <img src="Images/p18307_v_h10_aa.jpg" class="img4">
+                        <h3 class="h3-2">Matilda</h3>
+                        <p class="paragraph4"><img src="Images/star.png" class="img3"> 9.5</p>
+                        <p class="paragraph4">Description:Matilda is a heartwarming and<br> magical story about a brilliant young girl <br>with extraordinary powers.</p>
+                        <div class="viewBtnDiv">
+                            <button class="viewBtn">Add To Cart</button>
+                        </div>
+                    </div>
+                    <div class="firstMovie" data-name="interstellar">
+                        <img src="Images/interstellar-feat.jpeg" class="img4">
+                        <h3 class="h3-2">interstellar</h3>
+                        <p class="paragraph4"><img src="Images/star.png" class="img3"> 9.0</p>
+                        <p class="paragraph4">Description: A journey through space and<br> time to save humanity, emotional.</p>
+                        <div class="viewBtnDiv">
+                            <button class="viewBtn">Add To Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-div">
+            <div class="logo-Div">
+                <img src="Images/netflix.png" class="img5">
+                <div class="email-div">
+                    <p class="paragraph5">contact@ge.netflix.com</p>
+                </div>
+            </div>
+            <div class="location">
+                <p class="paragraph6">Locations</p>
+                <a class="a2" href="#">Tbilisi,Georgia</a>
+            </div>
+            <div class="aboutUs">
+                <p class="paragraph2">About Us</p>
+                <a class="a3" href="#">Netflix History</a>
+            </div>
+            <p class="copyright">&copy 2025 Netflix</p>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
